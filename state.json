@@ -4,41 +4,41 @@
     "month": "2026-12",
     "count": 1,
     "last_price": 680.6799926757812,
-    "last_check": "2026-12-24"
+    "last_check": "2026-12-25"
   },
   "QQQ": {
     "ref": 680.8400268554688,
     "month": "2026-12",
     "count": 1,
     "last_price": 680.8400268554688,
-    "last_check": "2026-12-24"
+    "last_check": "2026-12-25"
   },
   "NVDA": {
     "ref": 141.8300018310547,
     "month": "2026-12",
     "count": 3,
     "last_price": 141.8300018310547,
-    "last_check": "2026-12-24"
+    "last_check": "2026-12-25"
   },
   "SNDK": {
     "ref": 87.45999908447266,
     "month": "2026-12",
     "count": 6,
     "last_price": 87.45999908447266,
-    "last_check": "2026-12-24"
+    "last_check": "2026-12-25"
   },
   "AIPO": {
     "ref": 24.25,
     "month": "2026-12",
     "count": 1,
     "last_price": 24.25,
-    "last_check": "2026-12-24"
+    "last_check": "2026-12-25"
   },
   "MRAAY": {
     "ref": 16.479999542236328,
     "month": "2026-12",
     "count": 2,
     "last_price": 16.479999542236328,
-    "last_check": "2026-12-24"
+    "last_check": "2026-12-25"
   }
 }
